@@ -1,0 +1,40 @@
+/*Cutomizer CSS*/
+#accordion-section-solar_power_energy_pro h3.accordion-section-title,
+#customize-controls #accordion-section-solar_power_energy_pro .accordion-section-title button:focus,
+#customize-controls #accordion-section-solar_power_energy_pro .accordion-section-title:focus, 
+#customize-controls #accordion-section-solar_power_energy_pro .accordion-section-title:hover, 
+#customize-controls #accordion-section-solar_power_energy_pro.open .accordion-section-title, 
+#customize-controls #accordion-section-solar_power_energy_pro:hover>.accordion-section-title,
+#customize-controls #accordion-section-solar_power_energy_pro .accordion-section-title button:hover{
+  background: #29CA6F;
+  color:#fff;
+  border-left-color:#29CA6F;
+  font-size: 12px;
+}
+#customize-theme-controls #accordion-section-solar_power_energy_pro .accordion-section-title:after{
+  color:#fff;
+}
+
+.btn-lg, .btn-group-lg > .btn {
+  padding: 10px 16px;
+  font-size: 18px;
+  line-height: 1.33;
+  border-radius: 6px;
+}
+.upsell-btn > .btn-success {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+.upsell-btn{
+  margin-bottom: 20px;
+  margin-top: 10px;
+  text-align: center;
+  padding: 10px;
+  border-radius: 5px;
+  background: #29CA6F;
+}
+.upsell-btn-bottom{
+  margin-top:20px;
+}

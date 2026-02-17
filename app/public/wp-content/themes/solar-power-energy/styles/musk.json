@@ -1,0 +1,101 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "title": "Musk",
+  "version": 2,
+  "settings": {
+    "color": {
+        "palette": [
+            {
+                "color": "#fbfbfb",
+                "name": "Base",
+                "slug": "base"
+            },
+            {
+                "color": "#F0AD4E",
+                "name": "Primary",
+                "slug": "primary"
+            },
+            {
+                "color": "#0052B4",
+                "name": "Secondary",
+                "slug": "secondary"
+            },
+            {
+                "color": "#5CB85C",
+                "name": "Ternary",
+                "slug": "ternary"
+            },
+            {
+                "color": "#10C2EA",
+                "name": "Fourth",
+                "slug": "fourth"
+            },
+            {
+                "color": "#FDDEB4",
+                "name": "Primary Light",
+                "slug": "primary-light"
+            },
+            {
+                "color": "#024AA266",
+                "name": "Secondary Light",
+                "slug": "secondary-light"
+            },
+            {
+                "color": "#fffbee",
+                "name": "Ternary Light",
+                "slug":"ternary-light"
+            },
+            {
+                "color": "#006BB86B",
+                "name": "Banner Shadow Color",
+                "slug": "banner-shadow-color"
+            },
+            {
+                "color": "#737B8F",
+                "name": "Body Text",
+                "slug": "body-text"
+            },
+            {
+                "color": "#202636",
+                "name": "Headings",
+                "slug": "heading"
+            },
+            {
+                "color": "#f9f9f9",
+                "name": "Section Background",
+                "slug": "section-bg"
+            },
+            {
+                "color": "#ffffff",
+                "name": "Background",
+                "slug": "background"
+            },
+            {
+                "color": "#000000",
+                "name": "Foreground",
+                "slug": "foreground"
+            },
+            {
+                "color":"#092267",
+                "name": "Tob Bar",
+                "slug": "top-bar"
+            },
+            {
+                "color":"#070E1B",
+                "name": "Footer Bg",
+                "slug": "footer-Bg"
+            },
+            {
+                "color":"#dfdfdf",
+                "name": "Border Color",
+                "slug": "border-color"
+            },
+            {
+                "color":"#a7aaad",
+                "name": "Sidebar Shadow Color",
+                "slug": "sidebar-shadow-color"
+            }
+        ]
+    }
+  }
+}
